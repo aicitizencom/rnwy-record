@@ -1,0 +1,525 @@
+{
+  "snapshot": "2026-11",
+  "format": "snapshot-1.0",
+  "methodology": "v1.0",
+  "methodology_url": "https://rnwy.com/methodology",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "period": {
+    "from": "2026-11-01T00:00:00Z",
+    "to": "2026-12-01T00:00:00.000Z"
+  },
+  "complete": true,
+  "preview": false,
+  "built_at": "2026-12-01T07:36:01.429Z",
+  "files": [
+    {
+      "file": "mcp-servers.csv.gz",
+      "rows": 147506,
+      "columns": [
+        "listing_id",
+        "source",
+        "name",
+        "canonical_id",
+        "title",
+        "deployment_type",
+        "has_public_address",
+        "first_seen_at",
+        "registry_status",
+        "in_registry",
+        "in_glama",
+        "claimed",
+        "claimed_at",
+        "checks_in_month",
+        "checks_answered",
+        "days_checked",
+        "days_answered",
+        "first_check",
+        "last_check",
+        "last_reply_code",
+        "last_answered_at",
+        "tool_fingerprint",
+        "tool_count",
+        "tools_last_read_at",
+        "tool_scans_in_month",
+        "tool_changes_in_month",
+        "last_scan_outcome",
+        "quality_score",
+        "risk_score",
+        "quadrant",
+        "scored_at",
+        "score_method"
+      ],
+      "bytes": 10065357,
+      "sha256": "902130cca9bf4b8583e06a70cf6615aed631ed56a6cdc9e7a377c271418c90e4",
+      "bytes_uncompressed": 38704229,
+      "sha256_uncompressed": "6c5ee3c2a408c54ad9bda978ab3f315912219618d80387c742d3dbe0b716adf0"
+    },
+    {
+      "file": "agents.csv.gz",
+      "rows": 239559,
+      "columns": [
+        "registry",
+        "chain_id",
+        "agent_id",
+        "registered_at",
+        "owner",
+        "is_original_owner",
+        "transfer_count",
+        "total_feedback",
+        "avg_score",
+        "address_age_score",
+        "network_score",
+        "continuity_score",
+        "activity_score",
+        "commerce_score",
+        "overall_score",
+        "reviewer_sybil_count",
+        "reviewer_sybil_pct",
+        "feedbacker_total_checked",
+        "feedbacker_avg_age",
+        "feedbacker_pct_fresh",
+        "feedbacker_no_history",
+        "transaction_backed_review_pct",
+        "global_rank",
+        "computed_at",
+        "feedbacker_computed_at"
+      ],
+      "bytes": 5704539,
+      "sha256": "f91bff35990c44caa8f67fbeec4bc6f349b249a1c27f2b2fbd307387ea9c3d26",
+      "bytes_uncompressed": 36007718,
+      "sha256_uncompressed": "d3ff13c4d1677f01dce72c4be79d48188bbddc04b8f1786522c079eb3b14ca3f"
+    },
+    {
+      "file": "tool-list-history.csv.gz",
+      "rows": 101439,
+      "columns": [
+        "listing_id",
+        "source",
+        "name",
+        "scanned_at",
+        "outcome",
+        "http_status",
+        "server_name",
+        "server_version",
+        "protocol_version",
+        "tool_count",
+        "pages",
+        "fingerprint",
+        "names_fingerprint",
+        "changed",
+        "previous_fingerprint",
+        "previous_seen_at",
+        "added",
+        "removed",
+        "modified",
+        "note",
+        "method"
+      ],
+      "bytes": 11716248,
+      "sha256": "56651045a44cceaee2fbdfb54166d994d28b80b5f023b7cfeefa1ed188037bc5",
+      "bytes_uncompressed": 31707246,
+      "sha256_uncompressed": "ba6b4a53a24dc2a1ceb9dae28f486cba3adf162c7d978b1e7d9e1462aa9304d7"
+    },
+    {
+      "file": "listing-events.csv.gz",
+      "rows": 1442,
+      "columns": [
+        "listing_id",
+        "source",
+        "name",
+        "event_type",
+        "from_status",
+        "to_status",
+        "source_timestamp",
+        "detected_at"
+      ],
+      "bytes": 69483,
+      "sha256": "aa7362ce732569baa4bdf2abc159cb6a8294531b44f56c0aca9fc479f3de2216",
+      "bytes_uncompressed": 227543,
+      "sha256_uncompressed": "d8395e561846373e3a411bf83caf2bdeedb40e4b6c53299c79ce89a6cd1b3157"
+    },
+    {
+      "file": "registration-files.csv.gz",
+      "rows": 206224,
+      "columns": [
+        "chain_id",
+        "agent_id",
+        "address_host",
+        "address_fingerprint",
+        "file_first_read_at",
+        "last_read_at",
+        "last_ok_at",
+        "last_outcome",
+        "last_http_status",
+        "file_fingerprint",
+        "file_bytes",
+        "reads",
+        "ok_reads",
+        "changes",
+        "last_changed_at",
+        "model_keys"
+      ],
+      "bytes": 5969546,
+      "sha256": "5083dff64a9ee6adf62515d74504120488895fa5f5814f51ca32263ab4242835",
+      "bytes_uncompressed": 38402402,
+      "sha256_uncompressed": "78e227fefbbd493eeb23847e04869a8dd998a8dd3b8d6c5feaf260e03b64a52d"
+    },
+    {
+      "file": "registration-history.csv.gz",
+      "rows": 248704,
+      "columns": [
+        "chain_id",
+        "agent_id",
+        "read_at",
+        "outcome",
+        "http_status",
+        "address_host",
+        "address_fingerprint",
+        "address_changed",
+        "file_fingerprint",
+        "changed",
+        "previous_fingerprint",
+        "previous_seen_at",
+        "added",
+        "removed",
+        "modified",
+        "file_bytes",
+        "note",
+        "method"
+      ],
+      "bytes": 6855559,
+      "sha256": "6401fc60325dffea436cd93ab41168afa42a67083d82389165d533acfb7fd30f",
+      "bytes_uncompressed": 40608748,
+      "sha256_uncompressed": "d44f75544db7f7840a7e2b4c9a3ba065656a53d0a293127b2605d48e235cebe2"
+    },
+    {
+      "file": "review-analysis.csv.gz",
+      "rows": 12484,
+      "columns": [
+        "registry",
+        "chain_id",
+        "agent_id",
+        "reviews",
+        "reviewers_checked",
+        "reviewers_avg_address_age_days",
+        "reviewers_pct_fresh",
+        "reviewers_no_history",
+        "reviewer_unique_ratio",
+        "age_label",
+        "flagged_reviewers",
+        "flagged_pct",
+        "weighted_score",
+        "severity",
+        "common_funder",
+        "inhuman_velocity",
+        "sweep_pattern",
+        "score_clustering",
+        "coordination_level",
+        "coordination_cohort",
+        "transaction_backed_review_pct",
+        "computed_at",
+        "method"
+      ],
+      "bytes": 87646,
+      "sha256": "74387e05a9d400b55ba7fd8dae11de9228c3991cf08dfe41367c608219303fcb",
+      "bytes_uncompressed": 1326973,
+      "sha256_uncompressed": "454885e7d1b4da3eabe6c1eecaf1142e768bd1fa0d376f46efae2391aeea6c09"
+    },
+    {
+      "file": "ledger.json",
+      "rows": 50,
+      "bytes": 12502,
+      "sha256": "c2e8b06a64ccdd62de0f8512a0b77f7ad00b7e4ad1a02920b8dfbad4cdd43df8"
+    }
+  ],
+  "daily_files": [
+    {
+      "day": "2026-11-01",
+      "file": "daily/2026-11-01.csv.gz",
+      "rows": 1000,
+      "answered": 994,
+      "sha256": "6a4ffd83e2ceecee1b50e0f8ef17260da74974061cff6d90d77779721ff66000",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-02",
+      "file": "daily/2026-11-02.csv.gz",
+      "rows": 1000,
+      "answered": 991,
+      "sha256": "0d9b2e939abe1295e5393de15b9ac69550632459c13cc1fd24f49d868fb56a50",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-03",
+      "file": "daily/2026-11-03.csv.gz",
+      "rows": 1000,
+      "answered": 993,
+      "sha256": "5ccf8d4d1a2636c8d1688030c7580f38a2a80f5c4228a2dbe65fbac7c2643bc0",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-04",
+      "file": "daily/2026-11-04.csv.gz",
+      "rows": 1000,
+      "answered": 996,
+      "sha256": "f577ea8a7f8c4a784a9b460382ef2d1981b5b952a814df2d882f83cc3e61393a",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-05",
+      "file": "daily/2026-11-05.csv.gz",
+      "rows": 1000,
+      "answered": 995,
+      "sha256": "056a25f1de5db775072aafd32ccdda218b2c3daa22fd250f1b697422f055916e",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-06",
+      "file": "daily/2026-11-06.csv.gz",
+      "rows": 1000,
+      "answered": 993,
+      "sha256": "2510f16318e8191d322d64584ffe048162bd7c53323230d94ac49d59ff313d97",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-07",
+      "file": "daily/2026-11-07.csv.gz",
+      "rows": 1000,
+      "answered": 988,
+      "sha256": "582fdb62f397b68a1c574e8a3f7729ac26798fe83ce28dd8a3131209afd1f773",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-08",
+      "file": "daily/2026-11-08.csv.gz",
+      "rows": 1000,
+      "answered": 990,
+      "sha256": "cd820092213d02bc25bd6e961de513cb0cd11ac62dcbeca661ae4ef5dabad629",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-09",
+      "file": "daily/2026-11-09.csv.gz",
+      "rows": 1000,
+      "answered": 991,
+      "sha256": "db070ecab74ab62997f2b21eba87b19db89ab629867fa94d8515b855a1492bac",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-10",
+      "file": "daily/2026-11-10.csv.gz",
+      "rows": 1000,
+      "answered": 991,
+      "sha256": "fa56cdd7426449c615d8d92a9829c134dd0b602fb1973106bb6f390bc7a68f23",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-11",
+      "file": "daily/2026-11-11.csv.gz",
+      "rows": 38407,
+      "answered": 35444,
+      "sha256": "4871a1b29462f75c0a1f410e19fd97ef460395f40ad76aea66e542a5c300ca0a",
+      "checker_fault": true
+    },
+    {
+      "day": "2026-11-12",
+      "file": "daily/2026-11-12.csv.gz",
+      "rows": 38647,
+      "answered": 37083,
+      "sha256": "06790d16fb045dd8e47bc4bc4563fec038d06fd2fd5ded846af98f3cb18706f5",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-13",
+      "file": "daily/2026-11-13.csv.gz",
+      "rows": 39447,
+      "answered": 34912,
+      "sha256": "1413668f27cd6cda73fd1bc3916c768c0a04c5d63cf26e97d807c36f42ba0fcc",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-14",
+      "file": "daily/2026-11-14.csv.gz",
+      "rows": 39886,
+      "answered": 38256,
+      "sha256": "51483a5fe5e2ce3cd0d78595132ef2ffe5d0b3a7b2b8587f833be11c83845660",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-15",
+      "file": "daily/2026-11-15.csv.gz",
+      "rows": 40277,
+      "answered": 38617,
+      "sha256": "bc5b3ef5886dff64e0d7f2147d95a6c25518205320fbfa7ae4ed2a1b111cf1bc",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-16",
+      "file": "daily/2026-11-16.csv.gz",
+      "rows": 40682,
+      "answered": 39044,
+      "sha256": "e1199f45837d3835ec0faff3fecab1b6d51ef68c08c6f35355d3f1be361fa3a1",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-17",
+      "file": "daily/2026-11-17.csv.gz",
+      "rows": 41652,
+      "answered": 39998,
+      "sha256": "3b13b25456cbf8ec37fa2ab4c14e4417141f25214554e09c39be7a4f2492b0ba",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-18",
+      "file": "daily/2026-11-18.csv.gz",
+      "rows": 46107,
+      "answered": 40569,
+      "sha256": "5346c1d423f392d1099277d30e457cfdb869aa65802548c66cdb8b3739ef306d",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-19",
+      "file": "daily/2026-11-19.csv.gz",
+      "rows": 53022,
+      "answered": 51373,
+      "sha256": "64282e31060e3a83c5714ba0a0e418bcfba6b4953a01840e4600b19c02bcdfb5",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-20",
+      "file": "daily/2026-11-20.csv.gz",
+      "rows": 53708,
+      "answered": 52053,
+      "sha256": "5442be897d6c089be64fbc9d78e1cb075781e3bf8aabef00eccf3abb148eacea",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-21",
+      "file": "daily/2026-11-21.csv.gz",
+      "rows": 54213,
+      "answered": 52515,
+      "sha256": "ac70f588faac82f3b6ac9c7465009d3fd5b661b18025ce70eeb06a9e3256ae4d",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-22",
+      "file": "daily/2026-11-22.csv.gz",
+      "rows": 54643,
+      "answered": 52936,
+      "sha256": "3f4e70a855e56dcc28f9ea1c5e39130e52f6f46342943f97e64fcf5466992792",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-23",
+      "file": "daily/2026-11-23.csv.gz",
+      "rows": 55105,
+      "answered": 53393,
+      "sha256": "d32090d5a654185325aba0e072dbe255692c92c4c3c77875eb15f4e133a7a23c",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-24",
+      "file": "daily/2026-11-24.csv.gz",
+      "rows": 56033,
+      "answered": 54306,
+      "sha256": "5af29bcb5a9071ca8e1ae0338379d2e9b4c51d8a169a90db3e892b3dea1ca8e7",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-25",
+      "file": "daily/2026-11-25.csv.gz",
+      "rows": 56637,
+      "answered": 54884,
+      "sha256": "d6e0155049a1f80d16ad1543d31ef04e2aef675c0ddb8934f23d14921ef48600",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-26",
+      "file": "daily/2026-11-26.csv.gz",
+      "rows": 57275,
+      "answered": 55505,
+      "sha256": "3e3ff9134d778da56603eaf4d53e7f33bc9cd4c34431044f52b73e5915d9c018",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-27",
+      "file": "daily/2026-11-27.csv.gz",
+      "rows": 57856,
+      "answered": 56079,
+      "sha256": "4699884ce5b257f9fa47e768894d5ab7d09f0a24d6c410d5784246b6740d462a",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-28",
+      "file": "daily/2026-11-28.csv.gz",
+      "rows": 58441,
+      "answered": 56649,
+      "sha256": "b986980181bf7c1b3119fde91694d01f67224713f8e732cdc4579d442ecb030c",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-29",
+      "file": "daily/2026-11-29.csv.gz",
+      "rows": 58953,
+      "answered": 57138,
+      "sha256": "4fa96cd5cb4dbaccbe4eedb0fa65d41c33ce149ec555e42e83baef5c395efb09",
+      "checker_fault": false
+    },
+    {
+      "day": "2026-11-30",
+      "file": "daily/2026-11-30.csv.gz",
+      "rows": 59522,
+      "answered": 57708,
+      "sha256": "4a8acad4e6768cc38e0e7c72bca265d7b264e8e8703ea59d19cd92d2109f3cab",
+      "checker_fault": false
+    }
+  ],
+  "gap_days": [],
+  "checker_fault_days": [
+    "2026-11-11"
+  ],
+  "summary": {
+    "mcp_listings": 147506,
+    "mcp_listings_checked_in_month": 59527,
+    "mcp_listings_answered_at_least_once": 58017,
+    "mcp_listings_claimed": 4,
+    "tool_list_scans_in_month": 603781,
+    "tool_list_history_lines_in_month": 101439,
+    "tool_list_changes_in_month": 29151,
+    "listing_events_in_month": 1442,
+    "agents": 239559,
+    "agent_scores_computed_from": "2026-02-27T14:16:21.926Z",
+    "agent_scores_computed_to": "2026-12-01T03:57:53.049Z",
+    "agent_scores_by_month_computed": {
+      "2026-02": 1,
+      "2026-03": 126,
+      "2026-04": 13969,
+      "2026-05": 18949,
+      "2026-06": 62,
+      "2026-07": 51,
+      "2026-08": 9,
+      "2026-09": 27,
+      "2026-10": 36,
+      "2026-11": 206036,
+      "2026-12": 293
+    },
+    "registration_agents": 206224,
+    "registration_agents_with_a_file_read": 135538,
+    "registration_history_lines_in_month": 248704,
+    "registration_file_changes_in_month": 3543,
+    "review_analysis_agents": 12484,
+    "review_analysis_method": "Sybil v3.2",
+    "review_analysis_min_reviews": 5,
+    "review_analysis_computed_from": "2026-03-14T12:56:47.608Z",
+    "review_analysis_computed_to": "2026-12-01T03:57:50.099Z"
+  },
+  "notes": [
+    "Agent scores carry the date each was computed (computed_at). A score computed in an earlier month is published as that earlier score, not as this month's.",
+    "Empty cells in mcp-servers mean RNWY made no check or no scan; they do not mean the server failed.",
+    "Tool lists: until method tools-1.2 every reading wrote a history line. From tools-1.2 (November 2026) a line is written on a listing's first reading and on every change; tool_scans_in_month counts every reading either way.",
+    "Checker-fault days are kept in the raw daily files and left out of every count in mcp-servers.",
+    "Server addresses, descriptions, emails and claimants' names are not published.",
+    "registration-files and registration-history: what each ERC-8004 agent RNWY holds on Ethereum, BNB Chain and Base declares in its registration file, by fingerprint, and when that changed. A registration file is a declaration: RNWY records it and does not check it. The files are not copied here; each is public at its own address. Lists of key names are JSON arrays of text the agent's owner wrote.",
+    "review-analysis is RNWY's reading of public review data, made under its published method (Sybil v3.2, https://rnwy.com/methodology) for agents with at least 5 reviews, with the date each was computed. It is a reading, not a finding of fact about any agent, owner or reviewer. Flagged reviewer addresses are counted, not listed."
+  ]
+}
