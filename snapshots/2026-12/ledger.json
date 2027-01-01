@@ -1,0 +1,276 @@
+{
+  "month": "2026-12",
+  "days": [
+    {
+      "day": "2026-12-01",
+      "servers_checked": 60226,
+      "answered": 58411,
+      "sources": "smithery:13935,registry:46291"
+    },
+    {
+      "day": "2026-12-02",
+      "servers_checked": 60841,
+      "answered": 58996,
+      "sources": "smithery:13935,registry:46906"
+    },
+    {
+      "day": "2026-12-03",
+      "servers_checked": 61545,
+      "answered": 59657,
+      "sources": "smithery:13935,registry:47610"
+    },
+    {
+      "day": "2026-12-04",
+      "servers_checked": 62339,
+      "answered": 60458,
+      "sources": "smithery:13935,registry:48404"
+    },
+    {
+      "day": "2026-12-05",
+      "servers_checked": 63120,
+      "answered": 61248,
+      "sources": "smithery:13935,registry:49185"
+    },
+    {
+      "day": "2026-12-06",
+      "servers_checked": 63778,
+      "answered": 61884,
+      "sources": "smithery:13935,registry:49843"
+    },
+    {
+      "day": "2026-12-07",
+      "servers_checked": 64600,
+      "answered": 62541,
+      "sources": "smithery:13935,registry:50665"
+    },
+    {
+      "day": "2026-12-08",
+      "servers_checked": 65246,
+      "answered": 63265,
+      "sources": "smithery:13935,registry:51311"
+    },
+    {
+      "day": "2026-12-09",
+      "servers_checked": 65949,
+      "answered": 63954,
+      "sources": "smithery:13935,registry:52014"
+    },
+    {
+      "day": "2026-12-10",
+      "servers_checked": 66711,
+      "answered": 64684,
+      "sources": "smithery:13935,registry:52776"
+    },
+    {
+      "day": "2026-12-11",
+      "servers_checked": 67500,
+      "answered": 65450,
+      "sources": "smithery:13935,registry:53565"
+    },
+    {
+      "day": "2026-12-12",
+      "servers_checked": 68505,
+      "answered": 66456,
+      "sources": "smithery:13935,registry:54570"
+    },
+    {
+      "day": "2026-12-13",
+      "servers_checked": 69215,
+      "answered": 67146,
+      "sources": "smithery:13935,registry:55280"
+    },
+    {
+      "day": "2026-12-16",
+      "servers_checked": 71523,
+      "answered": 69376,
+      "sources": "smithery:13935,registry:57588"
+    },
+    {
+      "day": "2026-12-17",
+      "servers_checked": 72370,
+      "answered": 70078,
+      "sources": "smithery:13935,registry:58435"
+    },
+    {
+      "day": "2026-12-18",
+      "servers_checked": 73264,
+      "answered": 70945,
+      "sources": "smithery:13935,registry:59329"
+    },
+    {
+      "day": "2026-12-19",
+      "servers_checked": 74108,
+      "answered": 71757,
+      "sources": "smithery:13935,registry:60173"
+    },
+    {
+      "day": "2026-12-23",
+      "servers_checked": 77682,
+      "answered": 75241,
+      "sources": "smithery:13935,registry:63747"
+    },
+    {
+      "day": "2026-12-24",
+      "servers_checked": 64571,
+      "answered": 62008,
+      "sources": "smithery:0,registry:64571"
+    },
+    {
+      "day": "2026-12-25",
+      "servers_checked": 65513,
+      "answered": 62951,
+      "sources": "smithery:0,registry:65513"
+    },
+    {
+      "day": "2026-12-26",
+      "servers_checked": 66464,
+      "answered": 63862,
+      "sources": "smithery:0,registry:66464"
+    },
+    {
+      "day": "2026-12-27",
+      "servers_checked": 67382,
+      "answered": 64767,
+      "sources": "smithery:0,registry:67382"
+    },
+    {
+      "day": "2026-12-28",
+      "servers_checked": 68255,
+      "answered": 65608,
+      "sources": "smithery:0,registry:68255"
+    },
+    {
+      "day": "2026-12-29",
+      "servers_checked": 69260,
+      "answered": 66594,
+      "sources": "smithery:0,registry:69260"
+    },
+    {
+      "day": "2026-12-30",
+      "servers_checked": 70388,
+      "answered": 67640,
+      "sources": "smithery:0,registry:70388"
+    },
+    {
+      "day": "2026-12-31",
+      "servers_checked": 71303,
+      "answered": 68569,
+      "sources": "smithery:0,registry:71303"
+    }
+  ],
+  "events": [
+    {
+      "event_date": "2026-04-12",
+      "kind": "coverage",
+      "description": "Daily uptime record begins: remote MCP servers listed through Smithery. Any reply within 6 seconds counts as answered."
+    },
+    {
+      "event_date": "2026-05-28",
+      "kind": "agents",
+      "description": "The ERC-8004 agent index runs for the last time before being paused. Agents registered after this date are not yet indexed."
+    },
+    {
+      "event_date": "2026-11-10",
+      "kind": "integrity",
+      "description": "Public write access closed. Until this date several RNWY database tables, including agent scores, accepted writes from anyone holding the site's public key. The daily uptime table was not among them."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "coverage",
+      "description": "Coverage widened to every Smithery and Official MCP Registry server with a public address, checked every day in a fixed order, with reply codes stored. Until then about 1,000 servers were checked a day, a different selection each day, because of a database row limit."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "integrity",
+      "description": "An alarm now emails RNWY if a day of the record is missing or short. It runs outside the system that runs the checks."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "method",
+      "description": "MCP scoring method mcp-1.1: a server RNWY has never checked is no longer scored as if it were down. Its reliability is shown as unknown, its quality is scored on the other measured dimensions, and it is capped at 60."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "integrity",
+      "description": "RNWY stopped deleting its dated trust-score snapshots. Until this date, snapshots older than 10 weeks were deleted every night, so dated scores before early September 2026 are not kept."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "coverage",
+      "description": "Delistings from the Official MCP Registry are now recorded with a date (deprecated or deleted). Removals from Smithery and Glama cannot be detected yet."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "integrity",
+      "description": "A daily usage summary with no personal data is now kept permanently. Raw usage logs, which contain IP addresses, are still deleted after 90 days."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "method",
+      "description": "The Nov 11 daily check asked servers for a live stream instead of a plain reply. Some working MCP servers held the connection open until the 6-second timeout and were recorded as not answering. Fixed for Nov 12; the Nov 11 rows are kept as recorded."
+    },
+    {
+      "event_date": "2026-11-11",
+      "kind": "method",
+      "description": "Checker fault: about 1,400 of the 2,963 \"no answer\" results recorded on Nov 11 were caused by RNWY's own checker, not by the servers. From method mcp-1.2 (Nov 12), Nov 11 is not counted in uptime percentages or scores. The raw rows are kept unchanged."
+    },
+    {
+      "event_date": "2026-11-12",
+      "kind": "method",
+      "description": "Daily check now tries a second time before recording \"no answer\", and no uptime percentage is shown until a server has 7 checks (method mcp-1.2)."
+    },
+    {
+      "event_date": "2026-11-12",
+      "kind": "coverage",
+      "description": "Registry listings fully refreshed (62,646 servers). Registry status changes (deprecated, deleted) are recorded with dates from Nov 12; 162 events from the first night were rebuilt from stored listing status."
+    },
+    {
+      "event_date": "2026-11-12",
+      "kind": "integrity",
+      "description": "Reviewer analysis: until Nov 12, 2026, the reviewer analysis counted reviewer addresses whose age lookup had failed as having zero transaction history. 9,291 Base addresses were affected (also 142 on Polygon, 56 on BNB, 10 on Avalanche); 9,288 of the Base ones date from a single run on Apr 5, 2026. This could add \"zero transaction history\" and \"under 30 days old\" statements to an agent's reviewer analysis that RNWY had not observed. Trust scores were not affected: the scoring counted these addresses as unknown. Fixed Nov 12, 2026: they are reported as not yet looked up. The Base addresses are being looked up again, a limited number each night."
+    },
+    {
+      "event_date": "2026-11-13",
+      "kind": "integrity",
+      "description": "Agent trust scores: the reviewer-overlap penalty (5 points when more than 70% of an agent's reviewers also reviewed 5 or more other agents) was being applied to an arbitrary subset of agents. The scoring job read only the first 1,000 of about 37,000 rows of overlap figures. Counted on Nov 13, 2026: 47 agents carried the penalty and 1,896 met its conditions. Fixed Nov 13, 2026: an agent scored from this date gets the penalty whenever it meets the conditions. Earlier scores are not changed until the agent is next scored; each score's breakdown shows whether the penalty was applied."
+    },
+    {
+      "event_date": "2026-11-13",
+      "kind": "integrity",
+      "description": "Site outage, from at least 10:00 to about 13:50 UTC. The database could not keep up with reads. API calls could return an error or time out, two scheduled jobs (threat matching and MCP scoring) failed, and the homepage showed 0 for its totals. Wallet and agent pages treat a failed owner lookup as no agents, so some may have shown an owner with none. Cause: the lookup of an owner's agents read every agent row on each wallet and agent page view. What tipped it over that morning is not established; it came some hours after a bulk refresh of about 200,000 agents. Fixed the same day: the lookup now uses the owner index. Still open: pages that show 0 when a read fails."
+    },
+    {
+      "event_date": "2026-11-14",
+      "kind": "agents",
+      "description": "RNWY now keeps a list of every ERC-8004 agent registered on Ethereum, BNB Chain and Base, topped up once a day: registration date, review count and publisher. Agents registered after May 28 are on this list; most are not scored. The counts per chain and the biggest publishers are on this page."
+    },
+    {
+      "event_date": "2026-11-14",
+      "kind": "agents",
+      "description": "RNWY found that 895 agents on Ethereum and BNB Chain, nearly all added on November 13 and 14, carried the \"Original owner\" badge and its 5 points although RNWY had not read who first owned them. The value had been filled in by default. The same day RNWY read the first owner of each from the chain and rescored all 895: 884 are still held by the address they were issued to and keep the badge; 11 had been transferred, are now marked so, and score 5 points lower. New agents get the badge only after that read."
+    },
+    {
+      "event_date": "2026-11-16",
+      "kind": "method",
+      "description": "RNWY found that its nightly read of Smithery's directory had been failing to add most of what Smithery lists, while reporting success. The database refused a whole page of 100 servers whenever one of them was already held from another directory. On November 16 Smithery listed 20,752 servers; RNWY held 7,311 of them as Smithery listings and 1,714 from another directory, and had never held 11,727. Run logs show the fault back to at least September 15, 2026; older logs are gone. It was fixed the same day and the 11,727 servers were added. They join the daily check as their addresses are read, about 1,000 a day."
+    },
+    {
+      "event_date": "2026-11-18",
+      "kind": "integrity",
+      "description": "A learn page published on March 10, 2026, \"AI Agent Metadata on IPFS\", said RNWY checked 10 chains every 15 minutes and kept every version of agents' registration files. RNWY kept only the latest copy of each file, replaced on each read, and its log of changes holds no entries. Dated copies with a record of changes began on November 15, 2026, on Ethereum, BNB Chain and Base. The copies RNWY still held were set aside, and the page was corrected, on November 18, 2026."
+    },
+    {
+      "event_date": "2026-12-24",
+      "kind": "coverage",
+      "description": "RNWY stopped checking MCP servers hosted by Smithery (addresses on run.tools and server.smithery.ai): 14,044 listings. Smithery shut that hosting down on October 31, 2026, but its gateway kept replying, and from December 9 almost all of its run.tools addresses replied only with an error (HTTP 522, origin not reachable). RNWY counts any reply as \"answered\", so until now those listings were counted as answered and shown as live. The listings stay, marked as shut down. Rows already recorded are unchanged."
+    }
+  ],
+  "gap_days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+  ],
+  "checker_fault_days": []
+}
